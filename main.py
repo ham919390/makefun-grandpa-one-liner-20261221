@@ -3,10 +3,12 @@
 
 import os
 
-# First draft: grandpa does not trust the smart speaker.
+# Revised: grandpa distrusts the smart speaker, still delivers the
+# weather report nobody asked for, and signs off from his iPad.
 LINE = (
-    "I don't trust that Alexa machine. She answers too fast. "
-    "Nobody honest answers that fast. Love, Grandpa"
+    "I don't trust that Alexa. Asked her the weather and she answered "
+    "too fast. Nobody honest answers that fast. Anyway, 62 and sunny "
+    "here. Love, Grandpa. Sent from my iPad"
 )
 
 LIMIT = 200
